@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Hide white background */
+::-webkit-scrollbar {
+  width: 8px; /* thin scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: transparent; /* no background */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #3b3875; /* scrollbar color */
+  border-radius: 9999px;     /* rounded */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #6b63c0; /* darker on hover */
+}
+
+
+@theme{
+  --breakpoint-sm:640px;
+  --breakpoint-md: 1250px;
+
+}
